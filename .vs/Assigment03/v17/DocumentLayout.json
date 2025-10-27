@@ -1,0 +1,395 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\08\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\08\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\08\\manger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\08\\manger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\08\\developer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\08\\developer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\08\\hr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\08\\hr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\04\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\04\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\06\\bankacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\06\\bankacc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\07\\devices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\07\\devices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\07\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\07\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\07\\thermostat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\07\\thermostat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\07\\light.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\07\\light.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\05\\cow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\05\\cow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\05\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\05\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\05\\animale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\05\\animale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\05\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\05\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\04\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\04\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\assigment03.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\assigment03.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\03\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\03\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\03\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\03\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\03\\truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\03\\truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\02\\student grade tracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\02\\student grade tracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\assigment03\\assigment03\\models\\01\\book class system.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE292913-A693-4E3A-A935-F8D3F82DAB36}|Assigment03\\Assigment03.csproj|solutionrelative:assigment03\\models\\01\\book class system.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 23,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HR.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\08\\HR.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\08\\HR.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\08\\HR.cs",
+              "RelativeToolTip": "Assigment03\\Models\\08\\HR.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T14:37:09.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Developer.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\08\\Developer.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\08\\Developer.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\08\\Developer.cs",
+              "RelativeToolTip": "Assigment03\\Models\\08\\Developer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T14:32:57.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Manger.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\08\\Manger.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\08\\Manger.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\08\\Manger.cs",
+              "RelativeToolTip": "Assigment03\\Models\\08\\Manger.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T14:29:14.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\08\\Employee.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\08\\Employee.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\08\\Employee.cs",
+              "RelativeToolTip": "Assigment03\\Models\\08\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T14:21:25.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Controller.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\07\\Controller.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\07\\Controller.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\07\\Controller.cs",
+              "RelativeToolTip": "Assigment03\\Models\\07\\Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T13:09:12.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Thermostat.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\07\\Thermostat.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\07\\Thermostat.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\07\\Thermostat.cs",
+              "RelativeToolTip": "Assigment03\\Models\\07\\Thermostat.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T13:02:35.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Light.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\07\\Light.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\07\\Light.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\07\\Light.cs",
+              "RelativeToolTip": "Assigment03\\Models\\07\\Light.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:48:27.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Devices.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\07\\Devices.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\07\\Devices.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\07\\Devices.cs",
+              "RelativeToolTip": "Assigment03\\Models\\07\\Devices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:44:01.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BankAcc.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\06\\BankAcc.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\06\\BankAcc.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\06\\BankAcc.cs",
+              "RelativeToolTip": "Assigment03\\Models\\06\\BankAcc.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAuwDkAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:48:28.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Assigment03.csproj",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Assigment03.csproj",
+              "RelativeDocumentMoniker": "Assigment03\\Assigment03.csproj",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Assigment03.csproj",
+              "RelativeToolTip": "Assigment03\\Assigment03.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-25T12:55:36.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Cow.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\05\\Cow.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\05\\Cow.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\05\\Cow.cs",
+              "RelativeToolTip": "Assigment03\\Models\\05\\Cow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:34:51.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Dog.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\05\\Dog.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\05\\Dog.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\05\\Dog.cs",
+              "RelativeToolTip": "Assigment03\\Models\\05\\Dog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:34:37.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Cat.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\05\\Cat.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\05\\Cat.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\05\\Cat.cs",
+              "RelativeToolTip": "Assigment03\\Models\\05\\Cat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:34:29.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Animale.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\05\\Animale.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\05\\Animale.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\05\\Animale.cs",
+              "RelativeToolTip": "Assigment03\\Models\\05\\Animale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:34:20.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\04\\Order.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\04\\Order.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\04\\Order.cs",
+              "RelativeToolTip": "Assigment03\\Models\\04\\Order.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:38:47.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\04\\Product.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\04\\Product.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\04\\Product.cs",
+              "RelativeToolTip": "Assigment03\\Models\\04\\Product.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA6wCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T06:36:07.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Truck.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\03\\Truck.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\03\\Truck.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\03\\Truck.cs",
+              "RelativeToolTip": "Assigment03\\Models\\03\\Truck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:40:56.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\03\\Car.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\03\\Car.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\03\\Car.cs",
+              "RelativeToolTip": "Assigment03\\Models\\03\\Car.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowBYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:40:44.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\03\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\03\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\03\\Vehicle.cs",
+              "RelativeToolTip": "Assigment03\\Models\\03\\Vehicle.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA5wCMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:37:13.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Student Grade Tracker.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\02\\Student Grade Tracker.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\02\\Student Grade Tracker.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\02\\Student Grade Tracker.cs",
+              "RelativeToolTip": "Assigment03\\Models\\02\\Student Grade Tracker.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAmwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T12:24:36.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Book class system.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\01\\Book class system.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Models\\01\\Book class system.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Models\\01\\Book class system.cs",
+              "RelativeToolTip": "Assigment03\\Models\\01\\Book class system.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwB0AAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T11:18:01.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Program.cs",
+              "RelativeDocumentMoniker": "Assigment03\\Program.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\Assigment03\\Assigment03\\Program.cs",
+              "RelativeToolTip": "Assigment03\\Program.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAswIYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T11:09:21.606Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

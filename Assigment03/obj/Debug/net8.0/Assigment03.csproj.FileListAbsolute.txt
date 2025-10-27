@@ -1,0 +1,14 @@
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\bin\Debug\net8.0\Assigment03.exe
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\bin\Debug\net8.0\Assigment03.deps.json
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\bin\Debug\net8.0\Assigment03.runtimeconfig.json
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\bin\Debug\net8.0\Assigment03.dll
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\bin\Debug\net8.0\Assigment03.pdb
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\obj\Debug\net8.0\Assigment03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\obj\Debug\net8.0\Assigment03.AssemblyInfoInputs.cache
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\obj\Debug\net8.0\Assigment03.AssemblyInfo.cs
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\obj\Debug\net8.0\Assigment03.csproj.CoreCompileInputs.cache
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\obj\Debug\net8.0\Assigment03.dll
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\obj\Debug\net8.0\refint\Assigment03.dll
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\obj\Debug\net8.0\Assigment03.pdb
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\obj\Debug\net8.0\Assigment03.genruntimeconfig.cache
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\Assigment03\Assigment03\obj\Debug\net8.0\ref\Assigment03.dll
